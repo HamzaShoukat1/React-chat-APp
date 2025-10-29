@@ -1,12 +1,14 @@
 import { createBrowserRouter,createRoutesFromElements, Route } from "react-router-dom";
-import App from "../App";
+import AuthLayout from "../Authlayout/AuthLayout";
+import Signin from "../pages/Signin";
+import Signup from "../pages/Signup";
 
 export const router = createBrowserRouter(
     (createRoutesFromElements(
-        <Route element={<App />}>
+        <Route>
 
             <Route element={<AuthLayout />}>
-            <Route path="login" element={<Login />} />
+            <Route path="login" element={<Signin />} />
             <Route path="signup" element={<Signup />} />
 
 
